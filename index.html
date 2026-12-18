@@ -557,7 +557,7 @@ const ICONOS = {
 };
 const ICONOS_UNIDAD = {
   "dig4-sa1-1":["chip","gear"], "dig4-sa1-2":["network","radio"], "dig4-seguridad":["shield","people"],
-  "dig4-video":["camera","film"], "dig4-gamelab":["gamepad","star"], "dig4-bulos":["search","brain"],
+  "dig4-video":["camera","film"], "dig4-minecraft":["gamepad","network"], "dig4-bulos":["search","brain"],
   "dig4-mayores":["people","bulb"], "dig4-ia-app":["brain","code"],
   "p2-prog":["flow","code"], "p2-robot":["robot","flag"], "p2-reparto":["truck","route"],
   "p2-ia":["brain","eye"], "p2-techshow":["tv","star"],
@@ -1157,46 +1157,75 @@ const MATERIAS = [
        items:[
         {tipo:"interactiva", t:"¿Qué plano es?", s:"10 preguntas sobre planos y ángulos.", quiz:"planos"}
        ]}
-      ,{id:"dig4-gamelab", etiqueta:"Situación de aprendizaje 5", titulo:"GameLab: juega, piensa, mejora", subtitulo:"Proyecto Gamer",
-       bloque:"Bloques 3 y 4. Bienestar digital y ciudadanía digital crítica",
-       desc:"Elegimos un videojuego educativo gratuito, lo jugamos, lo analizamos a fondo (también cómo cuida nuestro tiempo y nuestros datos) y proponemos una mejora creativa que presentamos a la clase.",
-       criterios:["2.3","2.5","3.2","3.5","4.4","4.5","5.2","5.3"],
-       producto:"Ficha de análisis, propuesta de mejora y presentación final del videojuego.",
+      ,{id:"dig4-minecraft", etiqueta:"Situación de aprendizaje 5", titulo:"Ciudad digital segura", subtitulo:"Desafío Minecraft Education GVA: construimos un mundo curricular",
+       bloque:"Bloques 1, 2 y 3. Dispositivos y redes, creación de contenidos y seguridad digital",
+       desc:"Participamos en el III Concurs Desafiament Minecraft Education de la Generalitat (modalidad Informàtica). Entre todos construimos una ciudad en Minecraft Education en la que cada uno diseña un distrito que enseña un tema de lo que hemos aprendido: el ordenador, las redes, las contraseñas, la privacidad, las estafas… Los jugadores aprenden hablando con personajes, leyendo pizarras y libros y superando retos con redstone y Code Builder.",
+       criterios:["2.3","2.4","2.5","2.6","3.1","3.2","3.4","3.5","4.3","4.4","4.5","5.1","5.2","5.3","5.4"],
+       producto:"Mundo curricular «Ciudad digital segura» (.mcworld de menos de 50 MB) con NPC, pizarras, libros, redstone y Code Builder, su vídeo de presentación y los materiales para la ficha didáctica del concurso.",
        anexos:["sa5a1","sa5a2","sa5a3"],
        teoria:`
-        <p>Un <b>videojuego educativo</b> (o juego serio) está diseñado para enseñar algo mientras juegas. Para analizarlo como un experto, fíjate en estas piezas:</p>
+        <p><b>Minecraft Education</b> es la versión educativa de Minecraft. Además de construir, tiene herramientas pensadas para aprender: personajes que hablan, pizarras, libros, cámaras y Code Builder para programar. Con ellas vamos a crear un <b>mundo curricular</b>: un mundo que enseña algo a quien lo juega.</p>
+        <h3>El concurso</h3>
         <div class="defs">
-          <div><b>Mecánicas</b><p>Las reglas y las acciones que puedes hacer: saltar, responder, construir, gestionar recursos.</p></div>
-          <div><b>Dinámicas</b><p>Lo que pasa cuando juegas con esas reglas: competir, colaborar, explorar, superar retos.</p></div>
-          <div><b>Estética</b><p>Lo que sientes: diversión, tensión, curiosidad. Depende del diseño visual, el sonido y la historia.</p></div>
-          <div><b>Narrativa</b><p>La historia, los personajes y el mundo en el que transcurre el juego.</p></div>
+          <div><b>Qué es</b><p>El III Concurs Desafiament Minecraft Education 2026-2027 de la Generalitat Valenciana. Participamos en la modalidad <b>Informàtica</b>.</p></div>
+          <div><b>Qué se entrega</b><p>El mundo en formato <b>.mcworld</b> (máximo 50 MB) y una ficha didáctica en PDF. La entrega la hace el profesor por AULES.</p></div>
+          <div><b>Cuándo</b><p>Fecha límite de entrega: <b>24 de marzo de 2027</b>. Los finalistas se presentan en el evento final del <b>20 de abril de 2027</b>.</p></div>
+          <div><b>Licencia</b><p>Los mundos se publican con licencia <b>CC BY-SA 4.0</b>: cualquiera podrá usarlos citándonos. Todo lo que pongamos tiene que ser propio o con licencia libre.</p></div>
         </div>
-        <h3>Diseño que engancha… ¿demasiado?</h3>
-        <p>Muchos juegos y apps usan técnicas pensadas para que pases más tiempo dentro. No siempre son malas, pero conviene reconocerlas:</p>
+        <h3>Qué valora el jurado</h3>
+        <div class="table-wrap"><table class="tbl">
+          <thead><tr><th>Criterio del jurado</th><th>Qué significa para nosotros</th></tr></thead>
+          <tbody>
+            <tr><th>Relevancia curricular</th><td>Los contenidos son correctos, rigurosos y se ve claro qué aprende quien juega.</td></tr>
+            <tr><th>Creatividad e innovación</th><td>Una historia que engancha, un diseño original y mucha interacción: pizarras, carteles, libros y personajes (NPC) que explican los contenidos.</td></tr>
+            <tr><th>Calidad técnica</th><td>Un mundo bien diseñado y con mecanismos: redstone, puertas que se abren al acertar, comandos y Code Builder.</td></tr>
+            <tr><th>Documentación y presentación</th><td>La ficha didáctica, el vídeo de presentación y otros recursos que expliquen el mundo.</td></tr>
+          </tbody></table></div>
+        <h3>Las herramientas educativas de Minecraft</h3>
+        <div class="defs">
+          <div><b>NPC</b><p>Personajes que no juegan: hablan con el jugador, le explican contenidos, le hacen preguntas y pueden abrirle enlaces o ejecutar comandos.</p></div>
+          <div><b>Pizarras y carteles</b><p>Para escribir explicaciones, instrucciones y pistas dentro del mundo.</p></div>
+          <div><b>Libro y pluma</b><p>Para textos más largos: un manual, un diario, las reglas de un reto.</p></div>
+          <div><b>Redstone</b><p>El «cableado» de Minecraft: palancas, botones, placas de presión, puertas y pistones para crear mecanismos.</p></div>
+          <div><b>Code Builder</b><p>Programación por bloques (MakeCode) o Python para que el agente construya o para automatizar acciones.</p></div>
+          <div><b>Bloques de comandos</b><p>Ejecutan órdenes: teletransportar al jugador, dar objetos, mostrar mensajes o cambiar el tiempo.</p></div>
+        </div>
+        <h3>Los distritos de la ciudad</h3>
+        <p>Cada uno diseña un distrito sobre un tema del curso. Estas son ideas; podéis proponer otras.</p>
+        <div class="table-wrap"><table class="tbl">
+          <thead><tr><th>Distrito</th><th>Qué enseña</th></tr></thead>
+          <tbody>
+            <tr><th>Centro de datos</th><td>Los componentes del ordenador: un ordenador gigante que se recorre por dentro.</td></tr>
+            <tr><th>Puerto de la red</th><td>Redes: router, cable, wifi, IP y cómo viaja la información.</td></tr>
+            <tr><th>Barrio de las contraseñas</th><td>Contraseñas seguras y verificación en dos pasos.</td></tr>
+            <tr><th>Mercado de las estafas</th><td>Phishing, compras seguras y webs falsas.</td></tr>
+            <tr><th>Plaza de la privacidad</th><td>Huella digital, metadatos y configuración de las redes sociales.</td></tr>
+            <tr><th>Torre del cifrado</th><td>Cifrado de mensajes y webs seguras (https).</td></tr>
+            <tr><th>Parque del bienestar</th><td>Tiempo de pantalla, ciberacoso y cómo pedir ayuda.</td></tr>
+            <tr><th>Ayuntamiento digital</th><td>Administración electrónica, identidad digital y bulos.</td></tr>
+          </tbody></table></div>
+        <h3>Un buen distrito…</h3>
         <ul>
-          <li><b>Recompensas diarias y rachas:</b> te premian por volver cada día y te castigan si fallas uno.</li>
-          <li><b>Cajas de botín:</b> pagas o juegas por un premio al azar, un mecanismo parecido a las apuestas.</li>
-          <li><b>Compras dentro del juego</b> y monedas virtuales que esconden cuánto dinero real gastas.</li>
-          <li><b>Notificaciones</b> que te avisan para que vuelvas a jugar.</li>
-          <li><b>Partidas sin final claro</b>, que hacen difícil saber cuándo parar.</li>
-        </ul>
-        <h3>Accesibilidad</h3>
-        <p>Un buen juego educativo es para todos: texto legible y ajustable, subtítulos, colores que distingan también las personas con daltonismo, controles sencillos, varios idiomas y que funcione en distintos dispositivos.</p>`,
+          <li>Tiene un <b>objetivo claro</b>: el jugador sabe qué tiene que hacer y qué aprende.</li>
+          <li><b>Explica con personajes y pizarras</b>, no con muros de texto.</li>
+          <li>Tiene al menos <b>un reto interactivo</b> que solo se supera si se ha entendido el contenido.</li>
+          <li>Es <b>accesible</b>: textos cortos y legibles, caminos señalizados y retos para jugadores de todos los niveles.</li>
+          <li>Usa contenido <b>propio o con licencia libre</b> y no incluye datos personales ni nombres reales.</li>
+        </ul>`,
        tareas:[
-        {n:1, t:"Elige y juega", duracion:"2 sesiones", html:"<p>Elige un videojuego gratuito y educativo de la lista de recursos. Juega lo suficiente para conocerlo bien: prueba varios niveles, equivócate a propósito y fíjate en todo.</p>"},
-        {n:2, t:"Analiza el videojuego", duracion:"2 sesiones", html:"<p>Rellena la ficha de análisis (Anexo 3) con todo lo que has observado. Justifica cada respuesta con ejemplos concretos del juego: capturas, situaciones o niveles.</p>", entrega:"Ficha de análisis por Teams", evalua:"sa5a2"},
-        {n:3, t:"Propón una mejora", duracion:"3 sesiones", html:"<p>Diseña una mejora para el videojuego que salga de tu análisis. Puede ser:</p><ul><li><b>Visual:</b> rediseño de pantallas, personajes o menús.</li><li><b>Narrativa:</b> una historia o personajes nuevos.</li><li><b>De accesibilidad:</b> que lo pueda jugar más gente.</li><li><b>Funcional:</b> una nueva mecánica, un nivel o un modo de juego.</li></ul><p>Preséntala de forma visual (bocetos o maqueta en Canva) o escrita, explicando qué problema resuelve.</p>", entrega:"Propuesta de mejora por Teams", evalua:"sa5a2"},
-        {n:4, t:"Presentación final", duracion:"1 sesión", html:"<p>Presenta a la clase tu análisis y tu mejora con una presentación digital (Canva, Keynote, Genially…). Estructura recomendada: el juego en un minuto, qué enseña, cómo funciona, lo bueno y lo mejorable, bienestar y datos, y tu propuesta de mejora.</p>", entrega:"Presentación por Teams", evalua:"sa5a2"}
+        {n:1, t:"Conocemos el desafío", duracion:"1 sesión", html:"<p>Leemos juntos las bases del concurso y los criterios del jurado y exploramos mundos curriculares de otras ediciones. Anota tres ideas que te gustaría copiar y una cosa que harías diferente.</p>"},
+        {n:2, t:"Aprendemos Minecraft Education", duracion:"2 sesiones", html:"<p>Entramos con la cuenta del colegio y practicamos en un mundo de pruebas: moverse y construir en modo creativo, colocar pizarras, carteles y libros, crear un NPC que hable y haga una pregunta, montar una puerta con redstone y programar el agente con Code Builder.</p>", enlaces:[["Minecraft Education","https://education.minecraft.net/es-es"]]},
+        {n:3, t:"Diseñamos la ciudad", duracion:"2 sesiones", html:"<p>Entre todos escribimos la historia de la ciudad y dibujamos el mapa con los distritos. Cada uno elige su distrito y rellena la ficha de diseño (Anexo 3): qué enseña, qué personajes aparecen, qué dicen y qué reto tiene que superar el jugador.</p>", entrega:"Ficha de diseño del distrito por Teams", evalua:"sa5a2"},
+        {n:4, t:"Construimos mi distrito", duracion:"5 sesiones", html:"<p>Construye tu distrito siguiendo la ficha. Coloca los edificios, los caminos y las señales, y añade los contenidos con NPC, pizarras, carteles y libros. Revisa que lo que explicas es correcto y que los textos son cortos, sin faltas y fáciles de leer.</p>", evalua:"sa5a2"},
+        {n:5, t:"Retos interactivos: redstone y Code Builder", duracion:"3 sesiones", html:"<p>Añade a tu distrito al menos un reto que solo se supere si se ha entendido el contenido: una puerta de redstone que se abre al acertar, un NPC que pregunta y teletransporta, un bloque de comandos o una construcción hecha con Code Builder.</p>", evalua:"sa5a2"},
+        {n:6, t:"Unimos la ciudad y la probamos", duracion:"2 sesiones", html:"<p>Unimos todos los distritos en un solo mundo, con un punto de inicio que explique la historia. Cada uno prueba el distrito de un compañero con una lista de control, anota los fallos y los corregimos. Al final exportamos el mundo en .mcworld y comprobamos que pesa menos de 50 MB.</p>", evalua:"sa5a2"},
+        {n:7, t:"Vídeo de presentación y ficha didáctica", duracion:"2 sesiones", html:"<p>Grabamos y montamos un vídeo de 2-3 minutos que presente la ciudad: la historia, un recorrido por los distritos y qué se aprende en cada uno. Además, cada uno escribe la parte de su distrito para la ficha didáctica del concurso: contenidos, criterios que trabaja y cómo se juega.</p>", entrega:"Vídeo y texto para la ficha didáctica por Teams", evalua:"sa5a2"},
+        {n:8, t:"Presentación y reflexión", duracion:"1 sesión", html:"<p>Presentamos la ciudad a otro grupo, que la juega. Después, valora tu trabajo y el del equipo con la rúbrica del Anexo 2: qué ha funcionado, qué mejorarías y qué has aprendido.</p>", entrega:"Autoevaluación por Teams", evalua:"sa5a2"}
        ],
        items:[
-        {tipo:"juego", t:"Interland – Sé genial en Internet", s:"Ciudadanía digital.", url:"https://beinternetawesome.withgoogle.com/es_es/interland"},
-        {tipo:"juego", t:"Fiscalito – Agencia Tributaria", s:"Educación fiscal y ciudadanía.", url:"https://www.agenciatributaria.es/AEAT.internet/Fiscalito/Fiscalito.shtml"},
-        {tipo:"juego", t:"CyberScouts – INCIBE", s:"Ciberseguridad y redes sociales.", url:"https://cyberscouts.incibe.es/"},
-        {tipo:"juego", t:"Juegos educativos – Junta de Castilla y León", s:"Varias materias.", url:"https://www.educa.jcyl.es/es/recursos-educativos/juegos-educativos"},
-        {tipo:"juego", t:"Juegos de educación vial – DGT", s:"Seguridad vial.", url:"https://www.dgt.es/educacion-vial/juegos/"},
-        {tipo:"juego", t:"Odisea 2030", s:"ODS y sostenibilidad.", url:"https://odisea2030.org/"},
-        {tipo:"juego", t:"Play to Care – Save the Children", s:"Derechos de la infancia.", url:"https://www.playtocare.org/es/"},
-        {tipo:"juego", t:"Más juegos educativos – cristic", s:"Recopilación de juegos de varias materias.", url:"https://www.cristic.com/juegos-educativos/"}
+        {tipo:"contenido", t:"Concurso Desafío Minecraft Education", s:"Página de la Conselleria con las bases y los mundos finalistas.", url:"https://ceice.gva.es/va/web/innovacion-educacion/minecraft-education"},
+        {tipo:"contenido", t:"Minecraft Education", s:"Web oficial: descargas, tutoriales y mundos de ejemplo.", url:"https://education.minecraft.net/es-es"},
+        {tipo:"contenido", t:"Licencia CC BY-SA 4.0", s:"Qué significa la licencia con la que se publican los mundos.", url:"https://creativecommons.org/licenses/by-sa/4.0/deed.es"}
        ]}
       ,{id:"dig4-bulos", etiqueta:"Situación de aprendizaje 6", titulo:"¿Es verdad? IA, bulos y deepfakes", subtitulo:"Detectives de la información",
        bloque:"Bloque 4. Ciudadanía digital crítica",
@@ -2917,31 +2946,43 @@ const ANEXOS = {
     <p class="desc">Cada fila se puntúa de 1 a 4 y se multiplica por 2,5 para pasarla a nota sobre 10.</p>`},
   sa5a1:{titulo:"Anexo 1. Qué voy a valorar y cuánto cuenta", para:"todo el proyecto", html:`
     <div class="table-wrap"><table class="tbl ev">
-      <thead><tr><th>Qué se valora</th><th>Tarea</th><th>En qué me fijo</th><th>Criterios</th><th>Peso</th></tr></thead>
+      <thead><tr><th>Evidencia</th><th>Tarea</th><th>Cómo se valora</th><th>Criterios</th><th>Peso</th></tr></thead>
       <tbody>
-        <tr><th>Análisis del videojuego</th><td>2</td><td>Calidad y profundidad del análisis, justificación del valor educativo y presentación clara y cuidada</td><td>3.2 · 3.5 · 4.4 · 4.5</td><td>25 %</td></tr>
-        <tr><th>Propuesta de mejora</th><td>3</td><td>Originalidad, viabilidad y creatividad; relación con el análisis; diseño visual o técnico adecuado</td><td>2.3 · 5.2</td><td>25 %</td></tr>
-        <tr><th>Presentación final</th><td>4</td><td>Claridad, estructura y uso de herramientas digitales</td><td>2.5</td><td>20 %</td></tr>
-        <tr><th>Creatividad e innovación</th><td>3–4</td><td>Atractivo visual o conceptual; elementos nuevos e interesantes</td><td>2.3 · 5.2</td><td>15 %</td></tr>
-        <tr><th>Actitud y trabajo en el aula</th><td>1–4</td><td>Implicación, esfuerzo y compromiso</td><td>5.3</td><td>15 %</td></tr>
+        <tr><th>Ficha de diseño del distrito</th><td>3</td><td>Rúbrica (Anexo 2): fila B</td><td>2.3 · 4.5 · 5.2</td><td>10 %</td></tr>
+        <tr><th>Contenidos del distrito</th><td>4</td><td>Rúbrica (Anexo 2): fila A</td><td>3.1 · 3.2 · 3.4 · 3.5 · 4.4</td><td>25 %</td></tr>
+        <tr><th>Pizarras, libros, carteles y NPC</th><td>4</td><td>Rúbrica (Anexo 2): fila C</td><td>2.3 · 2.5</td><td>15 %</td></tr>
+        <tr><th>Retos interactivos y prueba</th><td>5–6</td><td>Rúbrica (Anexo 2): fila D</td><td>2.4 · 5.4</td><td>20 %</td></tr>
+        <tr><th>Vídeo de presentación y ficha didáctica</th><td>7</td><td>Rúbrica (Anexo 2): fila E</td><td>2.5 · 4.3</td><td>15 %</td></tr>
+        <tr><th>Trabajo en equipo y responsabilidad</th><td>todas</td><td>Observación, prueba cruzada y autoevaluación: fila F</td><td>2.6 · 5.1 · 5.3</td><td>15 %</td></tr>
       </tbody>
       <tfoot><tr><th colspan="4">Total</th><th>100 %</th></tr></tfoot>
     </table></div>`},
-  sa5a2:{titulo:"Anexo 2. Rúbrica del proyecto", para:"tareas 2, 3 y 4", html:`
+  sa5a2:{titulo:"Anexo 2. Rúbrica del mundo curricular", para:"tareas 3 a 8", html:`
+    <p>Las filas siguen los criterios del jurado del concurso: contenidos, creatividad, calidad técnica y documentación.</p>
     <div class="table-wrap"><table class="tbl rub">
       <thead><tr><th>Qué se valora</th><th>4 · Excelente</th><th>3 · Bien</th><th>2 · Mejorable</th><th>1 · Insuficiente</th></tr></thead>
       <tbody>
-        <tr><th>A. Análisis<span class="crit">4.4 · 3.5 · 3.2 · 4.5</span></th><td>Respondes todos los apartados de la ficha con ejemplos concretos del juego y valoras con criterio su valor educativo, su accesibilidad y cómo trata tu tiempo y tus datos.</td><td>Completas la ficha con ejemplos, aunque algún apartado es superficial.</td><td>Faltan apartados o las respuestas son muy generales, sin ejemplos.</td><td>La ficha está incompleta o no demuestra que hayas jugado.</td></tr>
-        <tr><th>B. Propuesta de mejora<span class="crit">5.2 · 2.3</span></th><td>Original, realista y bien explicada; resuelve un problema detectado en el análisis y está bien diseñada.</td><td>Clara y realista, relacionada con el análisis, con un diseño mejorable.</td><td>Poco desarrollada o sin relación clara con el análisis.</td><td>No hay propuesta o no se entiende.</td></tr>
-        <tr><th>C. Presentación<span class="crit">2.5</span></th><td>Bien estructurada, clara y visual; la expones con seguridad y respondes a las preguntas.</td><td>Clara y ordenada, con algún fallo de diseño o de exposición.</td><td>Desordenada, con mucho texto o leída.</td><td>No se entiende o no se presenta.</td></tr>
-        <tr><th>D. Creatividad<span class="crit">2.3 · 5.2</span></th><td>Aporta ideas nuevas y sorprendentes con un resultado muy atractivo.</td><td>Aporta alguna idea propia con un resultado atractivo.</td><td>Ideas poco originales.</td><td>Sin aportación propia.</td></tr>
-        <tr><th>E. Actitud y trabajo<span class="crit">5.3</span></th><td>Aprovechas todas las sesiones, cumples los plazos y ayudas a los demás.</td><td>Trabajas en clase y cumples los plazos.</td><td>Trabajas de forma irregular o con retrasos.</td><td>No aprovechas las sesiones.</td></tr>
-      </tbody>
-    </table></div>
-    <p class="desc">Cada fila se puntúa de 1 a 4 y se multiplica por 2,5 para pasarla a nota sobre 10.</p>`},
-  sa5a3:{titulo:"Anexo 3. Ficha de análisis del videojuego", para:"tarea 2", html:`
-    <p>Estas son las preguntas que tienes que responder. La plantilla en Word está en el canal de Teams de la materia.</p>
-    <div class="ficha"><div class="ficha-sec"><h4>Ficha técnica</h4><ul><li>Nombre del videojuego</li><li>Web de acceso o plataforma (¿navegador, app?)</li><li>Creador: quién lo ha hecho (empresa, organismo público, ONG…)</li><li>Idioma disponible</li><li>Número de jugadores y duración aproximada</li><li>¿Se puede guardar la partida? ¿Tiene instrucciones?</li></ul></div><div class="ficha-sec"><h4>1. Objetivo educativo</h4><ul><li>¿Qué intenta enseñar o reforzar?</li><li>¿Qué valores transmite?</li><li>¿Los contenidos son correctos? ¿Has encontrado algún error o idea falsa?</li></ul></div><div class="ficha-sec"><h4>2. Historia y mundo del juego</h4><ul><li>¿Tiene historia o narrador? ¿Qué importancia tiene?</li><li>¿Dónde y cuándo transcurre? ¿Cómo es el entorno?</li></ul></div><div class="ficha-sec"><h4>3. Mecánicas y dinámicas</h4><ul><li>¿Qué acciones hace el jugador? (resolver puzles, gestionar recursos, responder preguntas…)</li><li>¿Cuál es la misión? ¿Qué hay que hacer para ganar?</li><li>¿Cómo te recompensa? (puntos, niveles, insignias…)</li><li>¿Cuánto puedes decidir o cambiar tú dentro del juego?</li></ul></div><div class="ficha-sec"><h4>4. Diseño y accesibilidad</h4><ul><li>¿Está bien diseñado? ¿Es intuitivo?</li><li>¿Es accesible para todos? (tamaño del texto, subtítulos, colores, idioma, dispositivos)</li><li>¿Para qué edad crees que está pensado?</li></ul></div><div class="ficha-sec"><h4>5. Bienestar y datos personales</h4><ul><li>¿Te pide registrarte o datos personales? ¿Cuáles?</li><li>¿Tiene publicidad, compras o enlaces a redes sociales?</li><li>¿Usa trucos para que juegues más tiempo? (recompensas diarias, rachas, avisos)</li><li>¿Crees que es un juego sano para usar a menudo? ¿Por qué?</li></ul></div><div class="ficha-sec"><h4>6. Motivación y entretenimiento</h4><ul><li>¿Ha sido divertido? ¿Motiva a seguir jugando? ¿Por qué?</li></ul></div><div class="ficha-sec"><h4>7. Puntos fuertes y puntos a mejorar</h4><ul><li>Al menos dos fortalezas del juego</li><li>Al menos dos aspectos mejorables</li></ul></div><div class="ficha-sec"><h4>8. Propuesta de mejora</h4><ul><li>Describe una mejora concreta: una nueva mecánica, un rediseño visual, una mejora de accesibilidad, una adaptación para otro nivel educativo…</li></ul></div></div>`},
+        <tr><th>A. Contenidos del distrito<span class="crit">3.1 · 3.2 · 3.4 · 3.5 · 4.4</span></th><td>Los contenidos son correctos y completos, están bien explicados y se ve claramente qué aprende el jugador.</td><td>Contenidos correctos con algún apartado poco desarrollado.</td><td>Contenidos escasos o con errores.</td><td>El distrito no enseña nada del tema.</td></tr>
+        <tr><th>B. Diseño y ficha del distrito<span class="crit">2.3 · 4.5 · 5.2</span></th><td>Ficha completa; el distrito tiene una historia que engancha, un diseño original y es accesible: textos legibles, caminos señalizados y retos para todos.</td><td>Ficha completa y diseño cuidado, con algún aspecto mejorable.</td><td>Ficha incompleta o diseño poco cuidado.</td><td>No hay ficha o el distrito no se puede recorrer.</td></tr>
+        <tr><th>C. Pizarras, libros, carteles y NPC<span class="crit">2.3 · 2.5</span></th><td>Usa varios elementos educativos y los NPC presentan los contenidos de forma clara y atractiva, adaptada al jugador; textos sin faltas y con contenidos propios o con licencia.</td><td>Usa elementos educativos y NPC, con textos algo largos o mejorables.</td><td>Pocos elementos educativos o NPC que solo decoran.</td><td>Sin elementos educativos ni NPC.</td></tr>
+        <tr><th>D. Retos interactivos y prueba<span class="crit">2.4 · 5.4</span></th><td>Al menos un reto con redstone, comandos o Code Builder que funciona y exige haber entendido el contenido; corriges los fallos detectados en la prueba.</td><td>Reto interactivo que funciona, poco relacionado con el contenido o con algún fallo menor.</td><td>El reto funciona a medias o no se corrigen los fallos.</td><td>No hay reto interactivo.</td></tr>
+        <tr><th>E. Vídeo y ficha didáctica<span class="crit">2.5 · 4.3</span></th><td>Vídeo claro y atractivo, en 2-3 minutos; tu texto para la ficha explica bien contenidos, criterios y cómo se juega.</td><td>Vídeo y texto correctos con algún fallo.</td><td>Vídeo o texto incompletos.</td><td>No se entrega.</td></tr>
+        <tr><th>F. Trabajo en equipo y responsabilidad<span class="crit">2.6 · 5.1 · 5.3</span></th><td>Cumples tus plazos, te coordinas con el resto de distritos, ayudas a resolver problemas y afrontas las dificultades técnicas con buena actitud.</td><td>Cumples tu parte y colaboras.</td><td>Retrasos o poca coordinación.</td><td>No cumples tu parte.</td></tr>
+      </tbody></table></div>`},
+  sa5a3:{titulo:"Anexo 3. Ficha de diseño del distrito", para:"tarea 3", html:`
+    <p>Rellénala antes de construir. Si está bien pensada, construir será mucho más rápido.</p>
+    <div class="table-wrap"><table class="tbl">
+      <thead><tr><th>Apartado</th><th>Qué tienes que escribir</th></tr></thead>
+      <tbody>
+        <tr><th>1. Mi distrito</th><td>Nombre del distrito y tema del curso que enseña.</td></tr>
+        <tr><th>2. Qué aprende el jugador</th><td>Dos o tres ideas clave que tiene que llevarse.</td></tr>
+        <tr><th>3. La historia</th><td>Qué pasa en el distrito y qué tiene que conseguir el jugador.</td></tr>
+        <tr><th>4. Personajes (NPC)</th><td>Quién es cada personaje y qué dice, palabra por palabra.</td></tr>
+        <tr><th>5. Pizarras, carteles y libros</th><td>Qué textos aparecen y dónde.</td></tr>
+        <tr><th>6. El reto</th><td>Qué tiene que hacer el jugador para superarlo y con qué mecanismo (redstone, comandos, Code Builder).</td></tr>
+        <tr><th>7. Mapa</th><td>Un boceto del distrito: edificios, camino, dónde está cada personaje y el reto.</td></tr>
+        <tr><th>8. Recursos</th><td>Imágenes o textos que vas a usar, con su autoría o licencia.</td></tr>
+      </tbody></table></div>`},
   sa4a1:{titulo:"Anexo 1. Qué voy a valorar y cuánto cuenta", para:"todo el tema", html:`
     <div class="table-wrap"><table class="tbl ev">
       <thead><tr><th>Evidencia</th><th>Tarea</th><th>Cómo se valora</th><th>Criterios</th><th>Peso</th></tr></thead>
