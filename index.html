@@ -1096,7 +1096,77 @@ const MATERIAS = [
         {tipo:"interactiva", t:"Repaso: seguridad en la red", s:"8 preguntas sobre los cinco principios.", quiz:"seguridad4"},
         {tipo:"interactiva", t:"Ficha para 6.º: ¿Es seguro compartirlo?", s:"8 situaciones. Puedes usarla en tu sesión.", quiz:"seguridad"}
        ]}
-      ,{id:"dig4-video", etiqueta:"Situación de aprendizaje 4", titulo:"Edición de vídeo y sonido", subtitulo:"Luces, cámara… ¡acción!",
+      ,{id:"dig4-minecraft", etiqueta:"Situación de aprendizaje 4", titulo:"Ciudad digital segura", subtitulo:"Desafío Minecraft Education GVA: construimos un mundo curricular",
+       bloque:"Bloques 1, 2 y 3. Dispositivos y redes, creación de contenidos y seguridad digital",
+       desc:"Participamos en el III Concurs Desafiament Minecraft Education de la Generalitat (modalidad Informàtica). Entre todos construimos una ciudad en Minecraft Education en la que cada uno diseña un distrito que enseña un tema de lo que hemos aprendido: el ordenador, las redes, las contraseñas, la privacidad, las estafas… Los jugadores aprenden hablando con personajes, leyendo pizarras y libros y superando retos con redstone y Code Builder.",
+       criterios:["2.3","2.4","2.5","2.6","3.1","3.2","3.4","3.5","4.3","4.4","4.5","5.1","5.2","5.3","5.4"],
+       producto:"Mundo curricular «Ciudad digital segura» (.mcworld de menos de 50 MB) con NPC, pizarras, libros, redstone y Code Builder, su vídeo de presentación y los materiales para la ficha didáctica del concurso.",
+       anexos:["sa5a1","sa5a2","sa5a3"],
+       teoria:`
+        <p><b>Minecraft Education</b> es la versión educativa de Minecraft. Además de construir, tiene herramientas pensadas para aprender: personajes que hablan, pizarras, libros, cámaras y Code Builder para programar. Con ellas vamos a crear un <b>mundo curricular</b>: un mundo que enseña algo a quien lo juega.</p>
+        <h3>El concurso</h3>
+        <div class="defs">
+          <div><b>Qué es</b><p>El III Concurs Desafiament Minecraft Education 2026-2027 de la Generalitat Valenciana. Participamos en la modalidad <b>Informàtica</b>.</p></div>
+          <div><b>Qué se entrega</b><p>El mundo en formato <b>.mcworld</b> (máximo 50 MB) y una ficha didáctica en PDF. La entrega la hace el profesor por AULES.</p></div>
+          <div><b>Cuándo</b><p>Fecha límite de entrega: <b>24 de marzo de 2027</b>. Los finalistas se presentan en el evento final del <b>20 de abril de 2027</b>.</p></div>
+          <div><b>Licencia</b><p>Los mundos se publican con licencia <b>CC BY-SA 4.0</b>: cualquiera podrá usarlos citándonos. Todo lo que pongamos tiene que ser propio o con licencia libre.</p></div>
+        </div>
+        <h3>Qué valora el jurado</h3>
+        <div class="table-wrap"><table class="tbl">
+          <thead><tr><th>Criterio del jurado</th><th>Qué significa para nosotros</th></tr></thead>
+          <tbody>
+            <tr><th>Relevancia curricular</th><td>Los contenidos son correctos, rigurosos y se ve claro qué aprende quien juega.</td></tr>
+            <tr><th>Creatividad e innovación</th><td>Una historia que engancha, un diseño original y mucha interacción: pizarras, carteles, libros y personajes (NPC) que explican los contenidos.</td></tr>
+            <tr><th>Calidad técnica</th><td>Un mundo bien diseñado y con mecanismos: redstone, puertas que se abren al acertar, comandos y Code Builder.</td></tr>
+            <tr><th>Documentación y presentación</th><td>La ficha didáctica, el vídeo de presentación y otros recursos que expliquen el mundo.</td></tr>
+          </tbody></table></div>
+        <h3>Las herramientas educativas de Minecraft</h3>
+        <div class="defs">
+          <div><b>NPC</b><p>Personajes que no juegan: hablan con el jugador, le explican contenidos, le hacen preguntas y pueden abrirle enlaces o ejecutar comandos.</p></div>
+          <div><b>Pizarras y carteles</b><p>Para escribir explicaciones, instrucciones y pistas dentro del mundo.</p></div>
+          <div><b>Libro y pluma</b><p>Para textos más largos: un manual, un diario, las reglas de un reto.</p></div>
+          <div><b>Redstone</b><p>El «cableado» de Minecraft: palancas, botones, placas de presión, puertas y pistones para crear mecanismos.</p></div>
+          <div><b>Code Builder</b><p>Programación por bloques (MakeCode) o Python para que el agente construya o para automatizar acciones.</p></div>
+          <div><b>Bloques de comandos</b><p>Ejecutan órdenes: teletransportar al jugador, dar objetos, mostrar mensajes o cambiar el tiempo.</p></div>
+        </div>
+        <h3>Los distritos de la ciudad</h3>
+        <p>Cada uno diseña un distrito sobre un tema del curso. Estas son ideas; podéis proponer otras.</p>
+        <div class="table-wrap"><table class="tbl">
+          <thead><tr><th>Distrito</th><th>Qué enseña</th></tr></thead>
+          <tbody>
+            <tr><th>Centro de datos</th><td>Los componentes del ordenador: un ordenador gigante que se recorre por dentro.</td></tr>
+            <tr><th>Puerto de la red</th><td>Redes: router, cable, wifi, IP y cómo viaja la información.</td></tr>
+            <tr><th>Barrio de las contraseñas</th><td>Contraseñas seguras y verificación en dos pasos.</td></tr>
+            <tr><th>Mercado de las estafas</th><td>Phishing, compras seguras y webs falsas.</td></tr>
+            <tr><th>Plaza de la privacidad</th><td>Huella digital, metadatos y configuración de las redes sociales.</td></tr>
+            <tr><th>Torre del cifrado</th><td>Cifrado de mensajes y webs seguras (https).</td></tr>
+            <tr><th>Parque del bienestar</th><td>Tiempo de pantalla, ciberacoso y cómo pedir ayuda.</td></tr>
+            <tr><th>Ayuntamiento digital</th><td>Administración electrónica, identidad digital y bulos.</td></tr>
+          </tbody></table></div>
+        <h3>Un buen distrito…</h3>
+        <ul>
+          <li>Tiene un <b>objetivo claro</b>: el jugador sabe qué tiene que hacer y qué aprende.</li>
+          <li><b>Explica con personajes y pizarras</b>, no con muros de texto.</li>
+          <li>Tiene al menos <b>un reto interactivo</b> que solo se supera si se ha entendido el contenido.</li>
+          <li>Es <b>accesible</b>: textos cortos y legibles, caminos señalizados y retos para jugadores de todos los niveles.</li>
+          <li>Usa contenido <b>propio o con licencia libre</b> y no incluye datos personales ni nombres reales.</li>
+        </ul>`,
+       tareas:[
+        {n:1, t:"Conocemos el desafío", duracion:"1 sesión", html:"<p>Leemos juntos las bases del concurso y los criterios del jurado y exploramos mundos curriculares de otras ediciones. Anota tres ideas que te gustaría copiar y una cosa que harías diferente.</p>"},
+        {n:2, t:"Aprendemos Minecraft Education", duracion:"3 sesiones", html:"<p>Entramos con la cuenta del colegio y practicamos en un mundo de pruebas: moverse y construir en modo creativo, colocar pizarras, carteles y libros, crear un NPC que hable y haga una pregunta, montar una puerta con redstone y programar el agente con Code Builder.</p>", enlaces:[["Minecraft Education","https://education.minecraft.net/es-es"]]},
+        {n:3, t:"Diseñamos la ciudad", duracion:"2 sesiones", html:"<p>Entre todos escribimos la historia de la ciudad y dibujamos el mapa con los distritos. Cada uno elige su distrito y rellena la ficha de diseño (Anexo 3): qué enseña, qué personajes aparecen, qué dicen y qué reto tiene que superar el jugador.</p>", entrega:"Ficha de diseño del distrito por Teams", evalua:"sa5a2"},
+        {n:4, t:"Construimos mi distrito", duracion:"7 sesiones", html:"<p>Construye tu distrito siguiendo la ficha. Coloca los edificios, los caminos y las señales, y añade los contenidos con NPC, pizarras, carteles y libros. Revisa que lo que explicas es correcto y que los textos son cortos, sin faltas y fáciles de leer.</p>", evalua:"sa5a2"},
+        {n:5, t:"Retos interactivos: redstone y Code Builder", duracion:"4 sesiones", html:"<p>Añade a tu distrito al menos un reto que solo se supere si se ha entendido el contenido: una puerta de redstone que se abre al acertar, un NPC que pregunta y teletransporta, un bloque de comandos o una construcción hecha con Code Builder.</p>", evalua:"sa5a2"},
+        {n:6, t:"Unimos la ciudad y la probamos", duracion:"3 sesiones", html:"<p>Unimos todos los distritos en un solo mundo, con un punto de inicio que explique la historia. Cada uno prueba el distrito de un compañero con una lista de control, anota los fallos y los corregimos. Al final exportamos el mundo en .mcworld y comprobamos que pesa menos de 50 MB.</p>", evalua:"sa5a2"},
+        {n:7, t:"Vídeo de presentación y ficha didáctica", duracion:"3 sesiones", html:"<p>Grabamos y montamos un vídeo de 2-3 minutos que presente la ciudad: la historia, un recorrido por los distritos y qué se aprende en cada uno. Además, cada uno escribe la parte de su distrito para la ficha didáctica del concurso: contenidos, criterios que trabaja y cómo se juega.</p>", entrega:"Vídeo y texto para la ficha didáctica por Teams", evalua:"sa5a2"},
+        {n:8, t:"Presentación y reflexión", duracion:"1 sesión", html:"<p>Presentamos la ciudad a otro grupo, que la juega. Después, valora tu trabajo y el del equipo con la rúbrica del Anexo 2: qué ha funcionado, qué mejorarías y qué has aprendido.</p>", entrega:"Autoevaluación por Teams", evalua:"sa5a2"}
+       ],
+       items:[
+        {tipo:"contenido", t:"Concurso Desafío Minecraft Education", s:"Página de la Conselleria con las bases y los mundos finalistas.", url:"https://ceice.gva.es/va/web/innovacion-educacion/minecraft-education"},
+        {tipo:"contenido", t:"Minecraft Education", s:"Web oficial: descargas, tutoriales y mundos de ejemplo.", url:"https://education.minecraft.net/es-es"},
+        {tipo:"contenido", t:"Licencia CC BY-SA 4.0", s:"Qué significa la licencia con la que se publican los mundos.", url:"https://creativecommons.org/licenses/by-sa/4.0/deed.es"}
+       ]}
+      ,{id:"dig4-video", etiqueta:"Situación de aprendizaje 5", titulo:"Edición de vídeo y sonido", subtitulo:"Luces, cámara… ¡acción!",
        bloque:"Bloque 2. Digitalización del entorno personal de aprendizaje",
        desc:"Aprendemos el lenguaje del cine: los tipos de plano y los ángulos de cámara. Los cazamos con la cámara por el colegio y terminamos creando en grupo un cortometraje de ficción: guion, rodaje, edición de vídeo y sonido.",
        criterios:["2.1","2.3","2.5","2.6","3.2","3.6","4.1","5.1","5.2","5.3"],
@@ -1156,76 +1226,6 @@ const MATERIAS = [
        ],
        items:[
         {tipo:"interactiva", t:"¿Qué plano es?", s:"10 preguntas sobre planos y ángulos.", quiz:"planos"}
-       ]}
-      ,{id:"dig4-minecraft", etiqueta:"Situación de aprendizaje 5", titulo:"Ciudad digital segura", subtitulo:"Desafío Minecraft Education GVA: construimos un mundo curricular",
-       bloque:"Bloques 1, 2 y 3. Dispositivos y redes, creación de contenidos y seguridad digital",
-       desc:"Participamos en el III Concurs Desafiament Minecraft Education de la Generalitat (modalidad Informàtica). Entre todos construimos una ciudad en Minecraft Education en la que cada uno diseña un distrito que enseña un tema de lo que hemos aprendido: el ordenador, las redes, las contraseñas, la privacidad, las estafas… Los jugadores aprenden hablando con personajes, leyendo pizarras y libros y superando retos con redstone y Code Builder.",
-       criterios:["2.3","2.4","2.5","2.6","3.1","3.2","3.4","3.5","4.3","4.4","4.5","5.1","5.2","5.3","5.4"],
-       producto:"Mundo curricular «Ciudad digital segura» (.mcworld de menos de 50 MB) con NPC, pizarras, libros, redstone y Code Builder, su vídeo de presentación y los materiales para la ficha didáctica del concurso.",
-       anexos:["sa5a1","sa5a2","sa5a3"],
-       teoria:`
-        <p><b>Minecraft Education</b> es la versión educativa de Minecraft. Además de construir, tiene herramientas pensadas para aprender: personajes que hablan, pizarras, libros, cámaras y Code Builder para programar. Con ellas vamos a crear un <b>mundo curricular</b>: un mundo que enseña algo a quien lo juega.</p>
-        <h3>El concurso</h3>
-        <div class="defs">
-          <div><b>Qué es</b><p>El III Concurs Desafiament Minecraft Education 2026-2027 de la Generalitat Valenciana. Participamos en la modalidad <b>Informàtica</b>.</p></div>
-          <div><b>Qué se entrega</b><p>El mundo en formato <b>.mcworld</b> (máximo 50 MB) y una ficha didáctica en PDF. La entrega la hace el profesor por AULES.</p></div>
-          <div><b>Cuándo</b><p>Fecha límite de entrega: <b>24 de marzo de 2027</b>. Los finalistas se presentan en el evento final del <b>20 de abril de 2027</b>.</p></div>
-          <div><b>Licencia</b><p>Los mundos se publican con licencia <b>CC BY-SA 4.0</b>: cualquiera podrá usarlos citándonos. Todo lo que pongamos tiene que ser propio o con licencia libre.</p></div>
-        </div>
-        <h3>Qué valora el jurado</h3>
-        <div class="table-wrap"><table class="tbl">
-          <thead><tr><th>Criterio del jurado</th><th>Qué significa para nosotros</th></tr></thead>
-          <tbody>
-            <tr><th>Relevancia curricular</th><td>Los contenidos son correctos, rigurosos y se ve claro qué aprende quien juega.</td></tr>
-            <tr><th>Creatividad e innovación</th><td>Una historia que engancha, un diseño original y mucha interacción: pizarras, carteles, libros y personajes (NPC) que explican los contenidos.</td></tr>
-            <tr><th>Calidad técnica</th><td>Un mundo bien diseñado y con mecanismos: redstone, puertas que se abren al acertar, comandos y Code Builder.</td></tr>
-            <tr><th>Documentación y presentación</th><td>La ficha didáctica, el vídeo de presentación y otros recursos que expliquen el mundo.</td></tr>
-          </tbody></table></div>
-        <h3>Las herramientas educativas de Minecraft</h3>
-        <div class="defs">
-          <div><b>NPC</b><p>Personajes que no juegan: hablan con el jugador, le explican contenidos, le hacen preguntas y pueden abrirle enlaces o ejecutar comandos.</p></div>
-          <div><b>Pizarras y carteles</b><p>Para escribir explicaciones, instrucciones y pistas dentro del mundo.</p></div>
-          <div><b>Libro y pluma</b><p>Para textos más largos: un manual, un diario, las reglas de un reto.</p></div>
-          <div><b>Redstone</b><p>El «cableado» de Minecraft: palancas, botones, placas de presión, puertas y pistones para crear mecanismos.</p></div>
-          <div><b>Code Builder</b><p>Programación por bloques (MakeCode) o Python para que el agente construya o para automatizar acciones.</p></div>
-          <div><b>Bloques de comandos</b><p>Ejecutan órdenes: teletransportar al jugador, dar objetos, mostrar mensajes o cambiar el tiempo.</p></div>
-        </div>
-        <h3>Los distritos de la ciudad</h3>
-        <p>Cada uno diseña un distrito sobre un tema del curso. Estas son ideas; podéis proponer otras.</p>
-        <div class="table-wrap"><table class="tbl">
-          <thead><tr><th>Distrito</th><th>Qué enseña</th></tr></thead>
-          <tbody>
-            <tr><th>Centro de datos</th><td>Los componentes del ordenador: un ordenador gigante que se recorre por dentro.</td></tr>
-            <tr><th>Puerto de la red</th><td>Redes: router, cable, wifi, IP y cómo viaja la información.</td></tr>
-            <tr><th>Barrio de las contraseñas</th><td>Contraseñas seguras y verificación en dos pasos.</td></tr>
-            <tr><th>Mercado de las estafas</th><td>Phishing, compras seguras y webs falsas.</td></tr>
-            <tr><th>Plaza de la privacidad</th><td>Huella digital, metadatos y configuración de las redes sociales.</td></tr>
-            <tr><th>Torre del cifrado</th><td>Cifrado de mensajes y webs seguras (https).</td></tr>
-            <tr><th>Parque del bienestar</th><td>Tiempo de pantalla, ciberacoso y cómo pedir ayuda.</td></tr>
-            <tr><th>Ayuntamiento digital</th><td>Administración electrónica, identidad digital y bulos.</td></tr>
-          </tbody></table></div>
-        <h3>Un buen distrito…</h3>
-        <ul>
-          <li>Tiene un <b>objetivo claro</b>: el jugador sabe qué tiene que hacer y qué aprende.</li>
-          <li><b>Explica con personajes y pizarras</b>, no con muros de texto.</li>
-          <li>Tiene al menos <b>un reto interactivo</b> que solo se supera si se ha entendido el contenido.</li>
-          <li>Es <b>accesible</b>: textos cortos y legibles, caminos señalizados y retos para jugadores de todos los niveles.</li>
-          <li>Usa contenido <b>propio o con licencia libre</b> y no incluye datos personales ni nombres reales.</li>
-        </ul>`,
-       tareas:[
-        {n:1, t:"Conocemos el desafío", duracion:"1 sesión", html:"<p>Leemos juntos las bases del concurso y los criterios del jurado y exploramos mundos curriculares de otras ediciones. Anota tres ideas que te gustaría copiar y una cosa que harías diferente.</p>"},
-        {n:2, t:"Aprendemos Minecraft Education", duracion:"2 sesiones", html:"<p>Entramos con la cuenta del colegio y practicamos en un mundo de pruebas: moverse y construir en modo creativo, colocar pizarras, carteles y libros, crear un NPC que hable y haga una pregunta, montar una puerta con redstone y programar el agente con Code Builder.</p>", enlaces:[["Minecraft Education","https://education.minecraft.net/es-es"]]},
-        {n:3, t:"Diseñamos la ciudad", duracion:"2 sesiones", html:"<p>Entre todos escribimos la historia de la ciudad y dibujamos el mapa con los distritos. Cada uno elige su distrito y rellena la ficha de diseño (Anexo 3): qué enseña, qué personajes aparecen, qué dicen y qué reto tiene que superar el jugador.</p>", entrega:"Ficha de diseño del distrito por Teams", evalua:"sa5a2"},
-        {n:4, t:"Construimos mi distrito", duracion:"5 sesiones", html:"<p>Construye tu distrito siguiendo la ficha. Coloca los edificios, los caminos y las señales, y añade los contenidos con NPC, pizarras, carteles y libros. Revisa que lo que explicas es correcto y que los textos son cortos, sin faltas y fáciles de leer.</p>", evalua:"sa5a2"},
-        {n:5, t:"Retos interactivos: redstone y Code Builder", duracion:"3 sesiones", html:"<p>Añade a tu distrito al menos un reto que solo se supere si se ha entendido el contenido: una puerta de redstone que se abre al acertar, un NPC que pregunta y teletransporta, un bloque de comandos o una construcción hecha con Code Builder.</p>", evalua:"sa5a2"},
-        {n:6, t:"Unimos la ciudad y la probamos", duracion:"2 sesiones", html:"<p>Unimos todos los distritos en un solo mundo, con un punto de inicio que explique la historia. Cada uno prueba el distrito de un compañero con una lista de control, anota los fallos y los corregimos. Al final exportamos el mundo en .mcworld y comprobamos que pesa menos de 50 MB.</p>", evalua:"sa5a2"},
-        {n:7, t:"Vídeo de presentación y ficha didáctica", duracion:"2 sesiones", html:"<p>Grabamos y montamos un vídeo de 2-3 minutos que presente la ciudad: la historia, un recorrido por los distritos y qué se aprende en cada uno. Además, cada uno escribe la parte de su distrito para la ficha didáctica del concurso: contenidos, criterios que trabaja y cómo se juega.</p>", entrega:"Vídeo y texto para la ficha didáctica por Teams", evalua:"sa5a2"},
-        {n:8, t:"Presentación y reflexión", duracion:"1 sesión", html:"<p>Presentamos la ciudad a otro grupo, que la juega. Después, valora tu trabajo y el del equipo con la rúbrica del Anexo 2: qué ha funcionado, qué mejorarías y qué has aprendido.</p>", entrega:"Autoevaluación por Teams", evalua:"sa5a2"}
-       ],
-       items:[
-        {tipo:"contenido", t:"Concurso Desafío Minecraft Education", s:"Página de la Conselleria con las bases y los mundos finalistas.", url:"https://ceice.gva.es/va/web/innovacion-educacion/minecraft-education"},
-        {tipo:"contenido", t:"Minecraft Education", s:"Web oficial: descargas, tutoriales y mundos de ejemplo.", url:"https://education.minecraft.net/es-es"},
-        {tipo:"contenido", t:"Licencia CC BY-SA 4.0", s:"Qué significa la licencia con la que se publican los mundos.", url:"https://creativecommons.org/licenses/by-sa/4.0/deed.es"}
        ]}
       ,{id:"dig4-bulos", etiqueta:"Situación de aprendizaje 6", titulo:"¿Es verdad? IA, bulos y deepfakes", subtitulo:"Detectives de la información",
        bloque:"Bloque 4. Ciudadanía digital crítica",
